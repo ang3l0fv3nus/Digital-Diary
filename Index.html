@@ -1,1 +1,79 @@
 
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Digital Diary ♡</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>My Digital Diary ♡</h1>
+        <p>♡ a little place for my thoughts ♡</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#write">Write</a>
+        <a href="#entries">My Entries</a>
+    </nav>
+
+    <main>
+
+        <!-- Welcome -->
+        <section id="home" class="welcome">
+            <h2>Welcome to my diary 🌷</h2>
+            <p>Every page holds a little piece of me.</p>
+            <p>Take a moment, make yourself at home.</p>
+        </section>
+
+        <!-- New Entry -->
+        <section id="write" class="diary">
+            <h2>Dear Diary...</h2>
+
+            <label for="entryTitle">Entry Title</label>
+
+            <input
+                type="text"
+                id="entryTitle"
+                placeholder="A little title for today..."
+            >
+
+            <label for="entryText">Your Thoughts</label>
+
+            <textarea
+                id="entryText"
+                placeholder="Dear diary, today..."
+            ></textarea>
+
+            <button onclick="saveEntry()">
+                Save my entry ♡
+            </button>
+        </section>
+
+        <!-- Saved Entries -->
+        <section id="entries">
+            <h2>My Pages 📖</h2>
+
+            <div id="entryList">
+                <p>Your diary is waiting for its first entry. ♡</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Made with love & little memories ♡</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
